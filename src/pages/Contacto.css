@@ -1,0 +1,76 @@
+.contacto {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 64px 32px 96px;
+  text-align: center;
+}
+
+.contacto h1 {
+  font-size: 40px;
+  margin: 0 0 8px;
+}
+
+.contacto-subtitle {
+  color: var(--color-text-muted);
+  margin: 0 0 40px;
+}
+
+.contacto-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: left;
+}
+
+.contacto-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.contacto-form input,
+.contacto-form textarea {
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 15px;
+  resize: vertical;
+}
+
+.contacto-form input:focus,
+.contacto-form textarea:focus {
+  outline: none;
+  border-color: var(--color-accent-cyan);
+}
+
+.contacto-form button {
+  margin-top: 8px;
+  background-color: var(--color-accent-cyan);
+  color: #0a0a0f;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 14px 24px;
+  font-weight: 600;
+  font-size: 15px;
+  transition: opacity 0.15s ease;
+}
+
+.contacto-form button:hover {
+  opacity: 0.85;
+}
+
+.contacto-confirmacion {
+  color: var(--color-accent-cyan);
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .contacto {
+    padding: 48px 20px 64px;
+  }
+}
